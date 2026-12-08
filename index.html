@@ -2,89 +2,109 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sai Public School — Primary School, Pre-Primary to Class 5, Marwari Para, Pakur</title>
 <meta name="description" content="Sai Public School, Pakur — private unaided co-ed primary school, Pre-Primary to Class 5, Hindi medium, est. 2016. 66 students, 8 teachers. Admission enquiry on WhatsApp.">
 <style>
+
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#fff7ed;color:#1d2f42;line-height:1.6}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:#fdfaff;color:#241b3a;line-height:1.6}
 a{color:inherit}
-.topbar{background:#7f1d1d;color:#fed7aa;text-align:center;padding:9px 12px;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
-header{position:sticky;top:0;z-index:50;background:#fff7ed;display:flex;align-items:center;justify-content:space-between;padding:13px 24px;box-shadow:0 2px 14px rgba(0,0,0,.18)}
-.logo{font-family:Georgia,'Times New Roman',serif;font-size:23px;font-weight:bold;letter-spacing:.03em;color:#7f1d1d}
-.logo span{color:#ea580c}
-.logo small{display:block;font-family:'Segoe UI',system-ui,-apple-system,sans-serif;font-size:10px;letter-spacing:.3em;color:#5b7186;font-weight:normal}
-nav a{color:#7f1d1d;text-decoration:none;margin:0 12px;font-size:14px;font-weight:600}
-nav a:hover{color:#ea580c}
-.pill-btn{background:#ea580c;color:#ffffff;border:none;padding:11px 22px;border-radius:30px;font-weight:bold;cursor:pointer;font-size:14px;text-decoration:none;display:inline-block}
-.pill-btn:hover{opacity:.88}
+.topbar{background:linear-gradient(90deg,#6d28d9,#a855f7,#ec4899);color:#fff;text-align:center;padding:10px 12px;font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:700}
+header{position:sticky;top:0;z-index:50;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:13px 24px;box-shadow:0 2px 14px rgba(76,29,149,.14)}
+.logo{font-family:Georgia,'Times New Roman',serif;font-size:23px;font-weight:bold;letter-spacing:.03em;color:#4c1d95}
+.logo span{color:#db2777}
+.logo small{display:block;font-family:'Segoe UI',system-ui,sans-serif;font-size:10px;letter-spacing:.3em;color:#8b7bb8;font-weight:normal}
+nav a{color:#4c1d95;text-decoration:none;margin:0 12px;font-size:14px;font-weight:600}
+nav a:hover{color:#db2777}
+.pill-btn{background:linear-gradient(90deg,#7c3aed,#db2777);color:#fff;border:none;padding:11px 22px;border-radius:999px;font-weight:bold;cursor:pointer;font-size:14px;text-decoration:none;display:inline-block;box-shadow:0 6px 16px rgba(124,58,237,.35)}
+.pill-btn:hover{opacity:.9}
 .hero{display:grid;grid-template-columns:1fr 1.1fr;min-height:540px}
-.hero-copy{background:#ffedd5;padding:60px 44px;display:flex;flex-direction:column;justify-content:center}
-.hero-copy .eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#ea580c;font-weight:bold}
-.hero-copy h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(36px,5vw,56px);line-height:1.08;margin:16px 0 16px;color:#7f1d1d}
-.hero-copy h1 em{color:#ea580c;font-style:italic}
-.hero-copy p{font-size:17px;color:#5b7186;max-width:480px}
+.hero-copy{background:linear-gradient(135deg,#6d28d9,#a855f7 58%,#ec4899);padding:60px 44px;display:flex;flex-direction:column;justify-content:center;color:#fff}
+.hero-copy .eyebrow{font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#fde68a;font-weight:bold}
+.hero-copy h1{font-family:Georgia,'Times New Roman',serif;font-size:clamp(36px,5vw,56px);line-height:1.08;margin:16px 0;color:#fff}
+.hero-copy h1 em{color:#fde68a;font-style:italic}
+.hero-copy p{font-size:17px;color:#f3e8ff;max-width:480px}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .hero-img{position:relative;overflow:hidden}
 .hero-img img{width:100%;height:100%;object-fit:cover;display:block;min-height:420px}
-.hero-img .tag-card{position:absolute;left:20px;bottom:20px;background:rgba(255,255,255,.95);border-radius:12px;padding:12px 18px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
-.hero-img .tag-card b{font-family:Georgia,'Times New Roman',serif;font-size:18px;color:#1d2f42}
-.hero-img .tag-card span{display:block;font-size:13px;color:#5b7186}
-.btn{display:inline-block;background:#ea580c;color:#ffffff;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:15px;border:none;cursor:pointer}
-.btn:hover{opacity:.88}
-.btn.ghost{background:transparent;color:#7f1d1d;border:2px solid #ea580c}
-.btn.ghost:hover{background:#ea580c;color:#ffffff}
-.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#7f1d1d;color:#e8e2d8;text-align:center}
-.trust div{padding:20px 12px;border-right:1px solid rgba(255,255,255,.12)}
+.hero-img .tag-card{position:absolute;left:20px;bottom:20px;background:rgba(255,255,255,.96);border-radius:14px;padding:12px 18px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.hero-img .tag-card b{font-family:Georgia,'Times New Roman',serif;font-size:18px;color:#241b3a}
+.hero-img .tag-card span{display:block;font-size:13px;color:#6b7280}
+.btn{display:inline-block;background:linear-gradient(90deg,#7c3aed,#a855f7);color:#fff;padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:800;font-size:15px;border:none;cursor:pointer}
+.btn:hover{opacity:.92}
+.btn.ghost{background:transparent;color:#4c1d95;border:2px solid #7c3aed}
+.btn.ghost:hover{background:#f3e8ff}
+.hero-copy .btn{background:#fff;color:#6d28d9}
+.hero-copy .btn.ghost{background:transparent;color:#fff;border:2px solid #fff}
+.hero-copy .btn.ghost:hover{background:rgba(255,255,255,.18)}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:#4c1d95;color:#ede9fe;text-align:center}
+.trust div{padding:22px 12px;border-right:1px solid rgba(255,255,255,.14)}
 .trust div:last-child{border-right:none}
-.trust b{display:block;font-family:Georgia,'Times New Roman',serif;font-size:19px;color:#fdba74}
+.trust b{display:block;font-family:Georgia,'Times New Roman',serif;font-size:19px;color:#fbbf24}
 .trust span{font-size:13px}
 section{padding:58px 22px;max-width:1180px;margin:0 auto}
-h2{font-family:Georgia,'Times New Roman',serif;font-size:33px;text-align:center;color:#1d2f42}
-.sub{text-align:center;color:#5b7186;margin:8px auto 28px;max-width:660px;font-size:16px}
-.rule{width:64px;height:3px;background:#ea580c;margin:12px auto 0}
+h2{font-family:Georgia,'Times New Roman',serif;font-size:34px;text-align:center;color:#3b0764}
+.sub{text-align:center;color:#6b7280;margin:8px auto 28px;max-width:660px;font-size:16px}
+.rule{width:64px;height:4px;background:linear-gradient(90deg,#7c3aed,#ec4899);margin:12px auto 0;border-radius:2px}
+/* --- school bus --- */
+.bus-stage{position:relative;height:200px;overflow:hidden;background:linear-gradient(180deg,#ede9fe,#fdf2f8);border:2px dashed #c4b5fd;border-radius:22px}
+.bus-stage::after{content:"";position:absolute;left:0;right:0;bottom:26px;height:4px;background:repeating-linear-gradient(90deg,#a78bfa 0 34px,transparent 34px 64px)}
+#school-bus{position:absolute;left:0;top:46%;transform:translate(-52%,-50%);transition:left 1.2s cubic-bezier(.3,1.15,.4,1),transform 1.2s cubic-bezier(.3,1.15,.4,1);cursor:pointer;width:290px;z-index:2}
+#school-bus.driven{left:50%;transform:translate(-50%,-50%)}
+#school-bus:focus{outline:3px solid #7c3aed;outline-offset:4px;border-radius:12px}
+.bus-hint{text-align:center;font-weight:800;color:#7c3aed;font-size:16px;margin-top:16px;cursor:pointer}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:22px}
-.card{border:1px solid #cfdeee;border-radius:16px;overflow:hidden;background:#ffffff;box-shadow:0 2px 12px rgba(0,0,0,.07);display:flex;flex-direction:column}
+.card{border:1px solid #e9d5ff;border-radius:20px;overflow:hidden;background:#fff;box-shadow:0 4px 18px rgba(124,58,237,.10);display:flex;flex-direction:column}
 .card img{width:100%;height:220px;object-fit:cover;display:block}
 .card-body{padding:16px 18px;display:flex;flex-direction:column;flex:1}
-.tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#ea580c;font-weight:bold}
-.card h3{font-family:Georgia,'Times New Roman',serif;font-size:21px;margin:6px 0 4px;color:#1d2f42}
-.card p.desc{font-size:14px;color:#5b7186;flex:1}
-.price{font-size:16px;font-weight:bold;margin:12px 0 4px;color:#1d2f42}
-.price small{font-size:13px;color:#5b7186;font-weight:normal}
-.book-link{display:inline-block;margin-top:10px;background:#7f1d1d;color:#fff;text-align:center;padding:11px;border-radius:8px;cursor:pointer;font-size:14px;text-decoration:none;font-weight:600}
-.book-link:hover{background:#ea580c;color:#ffffff}
-.note{font-size:13px;color:#5b7186;text-align:center;margin-top:18px}
+.tag{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#db2777;font-weight:bold}
+.card h3{font-family:Georgia,'Times New Roman',serif;font-size:21px;margin:6px 0 4px;color:#241b3a}
+.card p.desc{font-size:14px;color:#6b7280;flex:1}
+.price{font-size:16px;font-weight:bold;margin:12px 0 4px;color:#241b3a}
+.price small{font-size:13px;color:#6b7280;font-weight:normal}
+.book-link{display:inline-block;margin-top:10px;background:linear-gradient(90deg,#7c3aed,#a855f7);color:#fff;text-align:center;padding:11px;border-radius:999px;cursor:pointer;font-size:14px;text-decoration:none;font-weight:700}
+.book-link:hover{opacity:.9}
+.note{font-size:13px;color:#6b7280;text-align:center;margin-top:18px}
+/* --- features: simple fact cards (services-grid lives here) --- */
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:6px}
+@media(max-width:760px){.feat-grid{grid-template-columns:1fr 1fr}}
+.feat{background:#fff;border:1px solid #e9d5ff;border-radius:18px;padding:20px 18px;border-top:5px solid #7c3aed;box-shadow:0 4px 16px rgba(124,58,237,.08)}
+.feat:nth-child(2){border-top-color:#db2777}
+.feat:nth-child(3){border-top-color:#f59e0b}
+.feat:nth-child(4){border-top-color:#0ea5e9}
+.feat:nth-child(5){border-top-color:#10b981}
+.feat b{display:block;font-size:17px;color:#3b0764;margin-bottom:4px}
+.feat span{font-size:14px;color:#6b7280}
+.band-fig{margin:26px 0 0}
+.band-fig img{width:100%;height:320px;object-fit:cover;border-radius:20px;display:block}
+.band-fig figcaption{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6b7280;text-align:center;padding:9px 4px 0}
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .gal figure{margin:0}
-.gal img{width:100%;height:230px;object-fit:cover;border-radius:14px;display:block}
-.gal figcaption{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#5b7186;text-align:center;padding:9px 4px 0}
-.band{background:#fee2e2;border-radius:20px;overflow:hidden;display:grid;grid-template-columns:1.1fr 1fr}
-.band img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
-.band .txt{padding:42px 38px}
-.band h2{text-align:left;font-size:29px;color:#1d2f42}
-.band ul{list-style:none;margin:18px 0 24px}
-.band li{padding:9px 0;border-bottom:1px solid #cfdeee;font-size:16px;color:#1d2f42}
-.band li::before{content:"\2713 ";color:#ea580c;font-weight:bold}
+.gal img{width:100%;height:230px;object-fit:cover;border-radius:16px;display:block}
+.gal figcaption{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6b7280;text-align:center;padding:9px 4px 0}
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
 .hours{width:100%;border-collapse:collapse}
-.hours td{padding:9px 6px;border-bottom:1px solid #cfdeee;font-size:16px}
-.hours tr.today td{font-weight:bold;background:#e3edf8}
-.open-pill{display:inline-block;padding:7px 18px;border-radius:30px;font-weight:bold;font-size:15px;margin-bottom:14px}
-.open-pill.open{background:#e2f3e2;color:#1d6b1d}
-.open-pill.closed{background:#fbe7e7;color:#9b1c1c}
+.hours td{padding:9px 6px;border-bottom:1px solid #e9d5ff;font-size:16px}
+.hours tr.today td{font-weight:bold;background:#f3e8ff}
+.open-pill{display:inline-block;padding:7px 18px;border-radius:999px;font-weight:bold;font-size:15px;margin-bottom:14px}
+.open-pill.open{background:#dcfce7;color:#166534}
+.open-pill.closed{background:#fee2e2;color:#991b1b}
 form label{display:block;font-weight:bold;margin:12px 0 4px}
-form input,form select,form textarea{width:100%;padding:12px;border:1px solid #cfdeee;border-radius:10px;font-size:16px;font-family:inherit;background:#fff}
+form input,form select,form textarea{width:100%;padding:12px;border:1.5px solid #ddd6fe;border-radius:12px;font-size:16px;font-family:inherit;background:#fff}
+form input:focus,form select:focus,form textarea:focus{outline:2px solid #a855f7;border-color:#a855f7}
 .call-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-.contact-box{background:#ffffff;border:1px solid #cfdeee;border-radius:16px;padding:24px;margin-top:26px}
-footer{background:#7f1d1d;color:#b9b2a6;padding:36px 20px;text-align:center;font-size:14px}
-footer a{color:#fdba74}
+.contact-box{background:#fff;border:1px solid #e9d5ff;border-radius:18px;padding:24px;margin-top:26px;box-shadow:0 4px 16px rgba(124,58,237,.08)}
+footer{background:#2e1065;color:#c4b5fd;padding:36px 20px;text-align:center;font-size:14px}
+footer a{color:#fbbf24}
 footer b{color:#fff;font-family:Georgia,'Times New Roman',serif;font-size:17px}
 .wa-float{position:fixed;bottom:20px;right:20px;z-index:90;background:#25d366;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)}
 @media(max-width:900px){
 .hero{grid-template-columns:1fr}.hero-copy{padding:44px 24px}.hero-img img{min-height:300px}
 .trust{grid-template-columns:repeat(2,1fr)}.trust div:nth-child(2){border-right:none}
-.band{grid-template-columns:1fr}.two-col{grid-template-columns:1fr}nav{display:none}}
+.two-col{grid-template-columns:1fr}nav{display:none}}
+
 </style>
 </head>
 <body>
@@ -99,9 +119,9 @@ footer b{color:#fff;font-family:Georgia,'Times New Roman',serif;font-size:17px}
   <div class="hero-copy">
     <span class="eyebrow">School • Pakur • Pre-Primary – Class 5</span>
     <h1>Chhoti classes,<br><em>badi shuruaat.</em></h1>
-    <p>Sai Public School — Marwari Para, Mansuri Tola, Pakur mein. Pre-Primary se Class 5 tak — Hindi medium, co-ed, est. 2016. Admission enquiry WhatsApp par.</p>
+    <p data-admin="tagline">Sai Public School — Marwari Para, Mansuri Tola, Pakur mein. Pre-Primary se Class 5 tak — Hindi medium, co-ed, est. 2016. Admission enquiry WhatsApp par.</p>
     <div class="hero-cta"><a class="btn" href="#batches">See Batches &darr;</a><a class="btn ghost" href="https://wa.me/918651337922?text=Namaste%2C%20mujhe%20Sai%20Public%20School%20ke%20batches%20ke%20baare%20mein%20jaanna%20hai.">WhatsApp Us</a></div>
-    <p style="font-size:13px;margin-top:20px;color:#5b7186">📍 Marwari Para, Mansuri Tola, Pakur &nbsp;•&nbsp; Mon–Sat subah 7 se dopahar 12 baje tak</p>
+    <p style="font-size:13px;margin-top:20px;color:#f3e8ff">📍 Marwari Para, Mansuri Tola, Pakur &nbsp;•&nbsp; Mon–Sat subah 7 se dopahar 12 baje tak</p>
   </div>
   <div class="hero-img">
     <img data-img="hero" src="" alt="Students in classroom — sample photo">
@@ -109,6 +129,32 @@ footer b{color:#fff;font-family:Georgia,'Times New Roman',serif;font-size:17px}
   </div>
 </div>
 <div class="trust"><div><b>Est. 2016</b><span>Private Unaided, Co-Ed</span></div><div><b>Pre-Primary – Class 5</b><span>Hindi Medium</span></div><div><b>66 Students • 8 Teachers</b><span>7 Classrooms</span></div><div><b>Mon–Sat 7 AM – 12 PM</b><span>Marwari Para, Pakur</span></div></div>
+
+<section class="bus-wrap" aria-label="School bus">
+  <h2>School Bus</h2>
+  <div class="rule"></div>
+  <p class="sub">Sai Public School ki bus — neeche wali bus side mein khadi hai. Us par click karo, woh chal kar center mein aa jayegi!</p>
+  <div class="bus-stage" id="bus-stage">
+    <div id="school-bus" role="button" tabindex="0" title="Bus chalao — click karo" onclick="this.classList.toggle('driven');document.getElementById('bus-hint').textContent=this.classList.contains('driven')?'\uD83C\uDF89 Bus center mein aa gayi! Dobara click karo, wapas jayegi.':'\uD83D\uDE8C Bus ko chalao — click karo';" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">
+      <svg viewBox="0 0 300 130" width="290" height="126" role="img" aria-label="Yellow school bus">
+        <rect x="8" y="18" width="284" height="72" rx="14" fill="#fbbf24" stroke="#b45309" stroke-width="3"/>
+        <rect x="8" y="54" width="284" height="9" fill="#b45309" opacity=".5"/>
+        <rect x="22" y="30" width="34" height="26" rx="4" fill="#bae6fd" stroke="#92400e" stroke-width="2"/>
+        <rect x="64" y="30" width="34" height="26" rx="4" fill="#bae6fd" stroke="#92400e" stroke-width="2"/>
+        <rect x="106" y="30" width="34" height="26" rx="4" fill="#bae6fd" stroke="#92400e" stroke-width="2"/>
+        <rect x="148" y="30" width="34" height="26" rx="4" fill="#bae6fd" stroke="#92400e" stroke-width="2"/>
+        <rect x="194" y="30" width="38" height="26" rx="4" fill="#bae6fd" stroke="#92400e" stroke-width="2"/>
+        <rect x="244" y="30" width="36" height="56" rx="4" fill="#78350f" stroke="#92400e" stroke-width="2"/>
+        <rect x="248" y="34" width="28" height="20" rx="3" fill="#bae6fd"/>
+        <text x="146" y="84" text-anchor="middle" font-size="13" font-weight="bold" fill="#78350f" font-family="Arial,sans-serif">SCHOOL BUS</text>
+        <circle cx="286" cy="48" r="6" fill="#fef08a" stroke="#92400e" stroke-width="2"/>
+        <circle cx="72" cy="96" r="17" fill="#1f2937"/><circle cx="72" cy="96" r="8" fill="#d1d5db"/>
+        <circle cx="228" cy="96" r="17" fill="#1f2937"/><circle cx="228" cy="96" r="8" fill="#d1d5db"/>
+      </svg>
+    </div>
+  </div>
+  <p class="bus-hint" id="bus-hint" onclick="document.getElementById('school-bus').click()">&#128652; Bus ko chalao — click karo</p>
+</section>
 
 <section id="batches">
   <h2>Our Batches</h2>
@@ -122,20 +168,18 @@ footer b{color:#fff;font-family:Georgia,'Times New Roman',serif;font-size:17px}
   <p class="note">* Batch-wise timing aur admission WhatsApp par poochhein — koi fee invent nahi ki gayi hai.</p>
 </section>
 <section id="features">
-  <div class="band">
-    <img data-img="band" src="" alt="Students in classroom — sample photo" loading="lazy">
-    <div class="txt">
-      <h2>Sai Public School Mein Kya Milega?</h2>
-      <ul>
-        <li>Est. 2016 — private unaided, co-ed school, Pakur mein</li>
-        <li>Pre-Primary se Class 5 tak — Hindi medium</li>
-        <li>66 students (37 boys, 29 girls) aur 8 teachers</li>
-        <li>7 classrooms — urban campus, Marwari Para, Pakur</li>
-        <li>Admission enquiry WhatsApp par</li>
-      </ul>
-      <a class="btn" href="https://wa.me/918651337922?text=Namaste%2C%20mujhe%20Sai%20Public%20School%20ke%20batches%20ke%20baare%20mein%20jaanna%20hai.">Ask About Admission &rarr;</a>
-    </div>
+  <h2>Sai Public School Mein Kya Milega?</h2>
+  <div class="rule"></div>
+  <p class="sub">Pre-Primary se Class 5 tak — Hindi medium, co-ed, est. 2016.</p>
+  <div class="feat-grid" id="services-grid">
+    <div class="feat"><b data-svc-name>Est. 2016</b><span class="svc-price">Private unaided, co-ed school, Pakur</span></div>
+    <div class="feat"><b data-svc-name>Pre-Primary – Class 5</b><span class="svc-price">Hindi medium</span></div>
+    <div class="feat"><b data-svc-name>66 Students • 8 Teachers</b><span class="svc-price">7 classrooms</span></div>
+    <div class="feat"><b data-svc-name>Mon–Sat 7 AM – 12 PM</b><span class="svc-price">Marwari Para, Pakur</span></div>
+    <div class="feat"><b data-svc-name>Admission Enquiry</b><span class="svc-price">WhatsApp par</span></div>
   </div>
+  <figure class="band-fig"><img data-img="band" src="" alt="Students in classroom — sample photo" loading="lazy"><figcaption>Students in classroom — sample photo</figcaption></figure>
+  <p style="text-align:center;margin-top:20px"><a class="btn" style="background:linear-gradient(90deg,#7c3aed,#db2777);color:#fff" href="https://wa.me/918651337922?text=Namaste%2C%20mujhe%20Sai%20Public%20School%20ke%20batches%20ke%20baare%20mein%20jaanna%20hai.">Ask About Admission &rarr;</a></p>
 </section>
 <section id="toppers">
   <h2>Our Toppers</h2>
@@ -173,8 +217,8 @@ footer b{color:#fff;font-family:Georgia,'Times New Roman',serif;font-size:17px}
     <div>
       <span class="open-pill" id="open-pill">Checking hours&hellip;</span>
       <table class="hours" id="hours-table"></table>
-      <p style="margin-top:14px"><b>Address:</b> Marwari Para, Mansuri Tola, Pakur, Jharkhand 816107</p>
-      <p><b>Phone:</b> <a href="tel:+918651337922">+91 86513 37922</a></p>
+      <p style="margin-top:14px" data-admin="address"><b>Address:</b> Marwari Para, Mansuri Tola, Pakur, Jharkhand 816107</p>
+      <p><b>Phone:</b> <a href="tel:+918651337922" data-admin="phone">+91 86513 37922</a></p>
       <div class="call-row">
         <a class="btn" href="tel:+918651337922">&#128222; Call Now</a>
         <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Sai%20Public%20School%2C%20Marwari%20Para%2C%20Mansuri%20Tola%2C%20Pakur%20816107" target="_blank" rel="noopener">Get Directions &rarr;</a>
@@ -182,7 +226,7 @@ footer b{color:#fff;font-family:Georgia,'Times New Roman',serif;font-size:17px}
     </div>
     <div>
       <img data-img="visit" src="" alt="School building — sample photo" style="width:100%;border-radius:16px" loading="lazy">
-      <p style="margin-top:14px">Mon–Sat 7:00 AM – 12:00 PM (Sunday not listed). Marwari Para, Mansuri Tola, Pakur, Jharkhand 816107.</p>
+      <p style="margin-top:14px" data-admin="hours">Mon–Sat 7:00 AM – 12:00 PM (Sunday not listed). Marwari Para, Mansuri Tola, Pakur, Jharkhand 816107.</p>
     </div>
   </div>
 </section>
@@ -248,5 +292,311 @@ function renderHours(){
 renderHours();
 </script>
 
+<!-- ===== PREMIUM SNIPPET: Admin panel + AI Assistant (shared, v1) ===== -->
+<!-- Inject this fragment right before </body>. Replace __CONFIG_JSON__ with the
+     per-site JSON config. Do NOT rename any id below — the video recorder and
+     verification scripts click #ww-admin-btn / #ww-ai-btn. No password anywhere:
+     the Admin panel opens directly on click. -->
+<style>
+:root{--ww-accent:#16a34a}
+#ww-admin-btn{position:fixed;left:14px;bottom:14px;z-index:9000;background:#111827;color:#fff;border:1px solid #374151;padding:10px 16px;border-radius:999px;font:700 13px Arial,Helvetica,sans-serif;letter-spacing:.08em;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+#ww-admin-btn:hover{background:#1f2937}
+#ww-admin-panel{position:fixed;top:0;right:0;bottom:0;width:min(380px,94vw);background:#fff;color:#111827;z-index:9001;box-shadow:-6px 0 30px rgba(0,0,0,.3);transform:translateX(105%);transition:transform .28s ease;display:flex;flex-direction:column;font-family:Arial,Helvetica,sans-serif}
+#ww-admin-panel.open{transform:translateX(0)}
+#ww-admin-panel header{background:#111827;color:#fff;padding:16px}
+#ww-admin-panel header b{font-size:17px}
+#ww-admin-panel header small{display:block;color:#9ca3af;font-size:12px;margin-top:3px}
+#ww-admin-tabs{display:flex;border-bottom:1px solid #e5e7eb}
+#ww-admin-tabs button{flex:1;padding:12px 4px;border:none;background:#f9fafb;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;color:#6b7280;border-bottom:3px solid transparent}
+#ww-admin-tabs button.active{color:#111827;border-bottom-color:var(--ww-accent);background:#fff}
+#ww-admin-body{flex:1;overflow-y:auto;padding:14px}
+#ww-admin-body h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#6b7280;margin:14px 0 8px}
+#ww-admin-body h4:first-child{margin-top:0}
+.ww-enq{border:1px solid #e5e7eb;border-radius:10px;padding:10px 12px;margin-bottom:10px;font-size:14px;line-height:1.5}
+.ww-enq b{font-size:14px}
+.ww-enq small{color:#6b7280}
+.ww-enq button{float:right;border:1px solid #e5e7eb;background:#fff;border-radius:6px;padding:3px 8px;cursor:pointer;font-size:12px}
+.ww-field{width:100%;padding:10px;border:1px solid #d1d5db;border-radius:8px;font:14px Arial,Helvetica,sans-serif;margin:4px 0 10px;box-sizing:border-box}
+.ww-field:focus{outline:2px solid var(--ww-accent);outline-offset:1px}
+#ww-admin-body label{font-size:13px;font-weight:700;color:#374151}
+.ww-save{width:100%;padding:12px;border:none;border-radius:10px;background:var(--ww-accent);color:#fff;font:700 15px Arial,Helvetica,sans-serif;cursor:pointer;margin-top:6px}
+.ww-stat-row{display:flex;gap:10px}
+.ww-stat{flex:1;background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;padding:12px;text-align:center}
+.ww-stat b{display:block;font-size:24px}
+.ww-stat span{font-size:12px;color:#6b7280}
+.ww-toggle{display:flex;align-items:center;justify-content:space-between;border:1px solid #e5e7eb;border-radius:10px;padding:12px;font-size:14px;font-weight:700}
+.ww-toggle input{width:20px;height:20px;accent-color:var(--ww-accent)}
+.ww-close-x{position:absolute;top:10px;right:12px;background:none;border:none;color:#9ca3af;font-size:22px;cursor:pointer}
+#ww-ai-btn{position:fixed;right:14px;bottom:86px;z-index:9000;background:var(--ww-accent);color:#fff;border:none;padding:12px 18px;border-radius:999px;font:700 14px Arial,Helvetica,sans-serif;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+#ww-ai-btn:hover{filter:brightness(1.08)}
+#ww-ai-panel{position:fixed;right:14px;bottom:140px;width:min(360px,94vw);max-height:min(480px,70vh);background:#fff;color:#111827;z-index:9001;border-radius:16px;box-shadow:0 10px 40px rgba(0,0,0,.35);display:none;flex-direction:column;overflow:hidden;font-family:Arial,Helvetica,sans-serif}
+#ww-ai-panel.open{display:flex}
+#ww-ai-panel header{background:var(--ww-accent);color:#fff;padding:13px 15px}
+#ww-ai-panel header b{font-size:15px}
+#ww-ai-panel header small{display:block;opacity:.9;font-size:12px;margin-top:2px}
+#ww-ai-msgs{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;min-height:120px}
+.ww-msg{max-width:88%;padding:9px 12px;border-radius:12px;font-size:14px;line-height:1.5;white-space:pre-line}
+.ww-msg.bot{background:#f3f4f6;align-self:flex-start;border-bottom-left-radius:4px}
+.ww-msg.user{background:var(--ww-accent);color:#fff;align-self:flex-end;border-bottom-right-radius:4px}
+.ww-msg.bot a{color:var(--ww-accent);font-weight:700}
+#ww-ai-chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}
+#ww-ai-chips button{border:1px solid #d1d5db;background:#fff;border-radius:999px;padding:6px 11px;font-size:12.5px;cursor:pointer}
+#ww-ai-chips button:hover{border-color:var(--ww-accent);color:var(--ww-accent)}
+#ww-ai-form{display:flex;border-top:1px solid #e5e7eb}
+#ww-ai-input{flex:1;border:none;padding:13px;font:14px Arial,Helvetica,sans-serif;outline:none}
+#ww-ai-form button{border:none;background:var(--ww-accent);color:#fff;padding:0 18px;font:700 14px Arial,Helvetica,sans-serif;cursor:pointer}
+</style>
+<button id="ww-admin-btn" type="button" onclick="window.__wwAdmin&&window.__wwAdmin.open()">&#9881; Admin</button>
+<div id="ww-admin-panel" role="dialog" aria-label="Admin panel">
+  <header><button class="ww-close-x" type="button" onclick="window.__wwAdmin&&window.__wwAdmin.close()">&times;</button>
+    <b id="ww-admin-title">Admin Panel</b>
+    <small>No password — owner access. Enquiries yahin save hoti hain.</small></header>
+  <div id="ww-admin-tabs">
+    <button type="button" data-tab="enq" class="active" onclick="window.__wwAdmin&&window.__wwAdmin.tab('enq')">Enquiries</button>
+    <button type="button" data-tab="edit" onclick="window.__wwAdmin&&window.__wwAdmin.tab('edit')">Edit Info</button>
+    <button type="button" data-tab="stats" onclick="window.__wwAdmin&&window.__wwAdmin.tab('stats')">Stats</button>
+  </div>
+  <div id="ww-admin-body">
+    <div id="ww-tab-enq"></div>
+    <div id="ww-tab-edit" style="display:none"></div>
+    <div id="ww-tab-stats" style="display:none"></div>
+  </div>
+</div>
+<button id="ww-ai-btn" type="button" onclick="window.__wwAI&&window.__wwAI.toggle()">&#10022; AI Assistant</button>
+<div id="ww-ai-panel" role="dialog" aria-label="AI Assistant">
+  <header><b id="ww-ai-title">AI Assistant</b><small id="ww-ai-sub">Sirf is business ke baare mein poochhiye</small></header>
+  <div id="ww-ai-msgs"></div>
+  <div id="ww-ai-chips"></div>
+  <form id="ww-ai-form"><input id="ww-ai-input" type="text" placeholder="Apna sawaal likhiye..." autocomplete="off"><button type="submit">Send</button></form>
+</div>
+<script>
+window.PREMIUM = {"slug": "sai-public-school-pakur", "name": "Sai Public School", "phone": "918651337922", "city": "Pakur", "address": "Marwari Para, Mansuri Tola, Pakur, Jharkhand 816107", "hoursText": "Mon–Sat subah 7:00 se dopahar 12:00 baje tak; Sunday not listed", "hoursNote": "", "tagline": "Chhoti classes, badi shuruaat.", "about": "Sai Public School, Pakur ki private unaided co-ed primary school hai — Pre-Primary se Class 5 tak, Hindi medium, est. 2016. 66 students, 8 teachers, 7 classrooms.", "services": [{"name": "Est. 2016", "price": "Private unaided, co-ed school, Pakur"}, {"name": "Pre-Primary – Class 5", "price": "Hindi medium"}, {"name": "66 Students • 8 Teachers", "price": "7 classrooms"}, {"name": "Mon–Sat 7 AM – 12 PM", "price": "Marwari Para, Pakur"}, {"name": "Admission Enquiry", "price": "WhatsApp par"}], "chips": ["Timings kya hai?", "Admission kaise lein?", "Address kya hai?", "Batches kaun se hain?"], "faqs": [{"keys": ["fees", "fee"], "a": "Fees publish nahi hai — admission aur fees ke liye WhatsApp par enquiry karein."}, {"keys": ["admission"], "a": "Admission enquiry WhatsApp par hoti hai — form bhariye ya seedha WhatsApp karein."}, {"keys": ["topper"], "a": "Topper details abhi Coming Soon hain — koi naam ya rank publish nahi hua hai."}, {"keys": ["batch"], "a": "Batches: Pre-Primary, Class 1–2, Class 3–5. Har batch ke liye alag WhatsApp enquiry button hai."}], "accent": "#7c3aed"};
+(function(){
+var C = window.PREMIUM || {};
+var SLUG = C.slug || 'site';
+var LS_ENQ = 'ww_enq_' + SLUG, LS_ADM = 'ww_admin_' + SLUG;
+if (C.accent) document.documentElement.style.setProperty('--ww-accent', C.accent);
+function lsGet(k, d){ try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch(e){ return d; } }
+function lsSet(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch(e){} }
+function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function waLink(){ return 'https://wa.me/' + (C.phone||'') + '?text=' + encodeURIComponent('Namaste! Mujhe ' + (C.name||'aapke business') + ' ke baare mein poochhna hai.'); }
+
+/* ---------- apply saved admin edits on load ---------- */
+function applyAdmin(){
+  var a = lsGet(LS_ADM, null); if(!a) return;
+  if (a.phone && a.phone !== C.phone){
+    document.querySelectorAll('[data-admin="phone"]').forEach(function(el){ el.textContent = a.phone; });
+    var digits = String(a.phone).replace(/\D/g,'');
+    document.querySelectorAll('a[href*="wa.me/"]').forEach(function(el){
+      el.href = el.href.replace(/wa\.me\/\d+/, 'wa.me/' + digits);
+    });
+    C.phone = a.phone;
+  }
+  if (a.address) document.querySelectorAll('[data-admin="address"]').forEach(function(el){ el.textContent = a.address; });
+  if (a.hours) document.querySelectorAll('[data-admin="hours"]').forEach(function(el){ el.textContent = a.hours; });
+  if (a.tagline) document.querySelectorAll('[data-admin="tagline"]').forEach(function(el){ el.textContent = a.tagline; });
+  if (a.open === false || a.open === true) applyOpen(a.open);
+  if (a.services && a.services.length) renderServices(a.services);
+}
+function applyOpen(isOpen){
+  var pill = document.getElementById('open-pill');
+  if (pill){ pill.textContent = isOpen ? 'Open Now' : 'Closed'; pill.style.background = isOpen ? '#16a34a' : '#dc2626'; pill.style.color = '#fff'; }
+}
+function renderServices(list){
+  var grid = document.getElementById('services-grid'); if(!grid) return;
+  if (C.serviceCardHtml){
+    grid.innerHTML = list.map(function(s){
+      return C.serviceCardHtml.split('{name}').join(esc(s.name)).split('{price}').join(esc(s.price||'Price on Enquiry'));
+    }).join('');
+    return;
+  }
+  var kids = Array.prototype.slice.call(grid.children);
+  if(!kids.length) return;
+  var frag = document.createDocumentFragment();
+  list.forEach(function(s, i){
+    // clone the card at the SAME index, so each service keeps its own photo/tag/link;
+    // only the name and price are replaced.
+    var tpl = kids[i] || kids[0];
+    var card = tpl.cloneNode(true);
+    var title = card.querySelector('h3,h4,[data-svc-name]') || card;
+    var priceEl = card.querySelector('[data-svc-price],.price,.svc-price');
+    if (!priceEl){ var els = card.querySelectorAll('*'); for (var i2=0;i2<els.length;i2++){ if (/Price on Enquiry|₹/.test(els[i2].textContent) && els[i2].children.length===0){ priceEl = els[i2]; break; } } }
+    if (title && title !== card) title.textContent = s.name; else if (title === card){ card.childNodes.forEach(function(n){ if(n.nodeType===3 && n.textContent.trim()) n.textContent = s.name; }); }
+    if (priceEl) priceEl.textContent = s.price || 'Price on Enquiry';
+    frag.appendChild(card);
+  });
+  // keep any extra original cards (e.g. a booking CTA card) untouched
+  for (var j = list.length; j < kids.length; j++) frag.appendChild(kids[j]);
+  grid.innerHTML = ''; grid.appendChild(frag);
+}
+
+/* ---------- enquiries: intercept every form submit ---------- */
+document.addEventListener('submit', function(ev){
+  var f = ev.target; if(!f || f.id === 'ww-ai-form') return;
+  var data = {};
+  Array.prototype.forEach.call(f.elements || [], function(el){
+    if(!el.name && !el.id) return;
+    var key = String((el.name||el.id||'') + ' ' + (el.placeholder||'')).toLowerCase();
+    var val = String(el.value||'').trim(); if(!val) return;
+    if (key.indexOf('name') > -1 && !data.name) data.name = val;
+    else if ((key.indexOf('phone')>-1||key.indexOf('mobile')>-1||key.indexOf('number')>-1) && !data.phone) data.phone = val;
+    else if ((key.indexOf('message')>-1||key.indexOf('service')>-1||key.indexOf('require')>-1||key.indexOf('msg')>-1||key.indexOf('enquir')>-1) && !data.msg) data.msg = val;
+  });
+  if (!data.name && !data.phone && !data.msg) return;
+  var list = lsGet(LS_ENQ, []);
+  list.unshift({ name: data.name||'—', phone: data.phone||'—', msg: data.msg||'—', time: new Date().toLocaleString('en-IN', {day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}) });
+  lsSet(LS_ENQ, list.slice(0, 200));
+  renderEnq();
+}, false);
+
+/* ---------- admin panel ---------- */
+var panel = document.getElementById('ww-admin-panel');
+function renderEnq(){
+  var el = document.getElementById('ww-tab-enq'); if(!el) return;
+  var list = lsGet(LS_ENQ, []);
+  var h = '<h4>Enquiries (' + list.length + ')</h4>';
+  if (!list.length) h += '<p style="color:#6b7280;font-size:14px">Abhi koi enquiry nahi aayi. Jab koi form bharega, yahin dikhega.</p>';
+  list.forEach(function(e, i){
+    h += '<div class="ww-enq"><button type="button" data-del="' + i + '">Delete</button><b>' + esc(e.name) + '</b> <small>' + esc(e.time||'') + '</small><br><small>' + esc(e.phone) + '</small><br>' + esc(e.msg) + '</div>';
+  });
+  if (list.length) h += '<button class="ww-save" type="button" id="ww-clear-enq" style="background:#dc2626">Clear All Enquiries</button>';
+  el.innerHTML = h;
+  el.querySelectorAll('[data-del]').forEach(function(b){
+    b.onclick = function(){ var l = lsGet(LS_ENQ, []); l.splice(+b.getAttribute('data-del'), 1); lsSet(LS_ENQ, l); renderEnq(); renderStats(); };
+  });
+  var cl = document.getElementById('ww-clear-enq');
+  if (cl) cl.onclick = function(){ lsSet(LS_ENQ, []); renderEnq(); renderStats(); };
+}
+function renderEdit(){
+  var el = document.getElementById('ww-tab-edit'); if(!el) return;
+  var a = lsGet(LS_ADM, {}) || {};
+  var svcs = (a.services || C.services || []).map(function(s){ return s.name + ' | ' + (s.price||'Price on Enquiry'); }).join('\n');
+  el.innerHTML =
+    '<h4>Business Info</h4>' +
+    '<label>Phone (WhatsApp)</label><input class="ww-field" id="ww-f-phone" value="' + esc(a.phone || C.phone || '') + '">' +
+    '<label>Address</label><input class="ww-field" id="ww-f-addr" value="' + esc(a.address || C.address || '') + '">' +
+    '<label>Hours / Timings</label><input class="ww-field" id="ww-f-hours" value="' + esc(a.hours || C.hoursText || '') + '">' +
+    '<label>Hero tagline</label><input class="ww-field" id="ww-f-tag" value="' + esc(a.tagline || C.tagline || '') + '">' +
+    '<label>Services — ek line mein ek service: Name | Price</label><textarea class="ww-field" id="ww-f-svc" rows="7">' + esc(svcs) + '</textarea>' +
+    '<div class="ww-toggle"><span>Shop / Business Open hai?</span><input type="checkbox" id="ww-f-open" ' + ((a.open===false)?'':'checked') + '></div>' +
+    '<button class="ww-save" type="button" id="ww-save-info">Save Changes</button>' +
+    '<p style="color:#6b7280;font-size:12.5px;margin-top:10px">Save karte hi changes site par live dikhenge aur browser mein save rahenge.</p>';
+  document.getElementById('ww-save-info').onclick = function(){
+    var lines = document.getElementById('ww-f-svc').value.split('\n').map(function(l){ return l.trim(); }).filter(Boolean);
+    var services = lines.map(function(l){ var p = l.split('|'); return { name: (p[0]||'').trim(), price: (p[1]||'Price on Enquiry').trim() }; });
+    var adm = { phone: document.getElementById('ww-f-phone').value.trim(),
+      address: document.getElementById('ww-f-addr').value.trim(),
+      hours: document.getElementById('ww-f-hours').value.trim(),
+      tagline: document.getElementById('ww-f-tag').value.trim(),
+      services: services,
+      open: document.getElementById('ww-f-open').checked };
+    lsSet(LS_ADM, adm); applyAdmin(); renderStats();
+    var b = document.getElementById('ww-save-info'); b.textContent = 'Saved ✓'; setTimeout(function(){ b.textContent = 'Save Changes'; }, 1500);
+  };
+}
+function renderStats(){
+  var el = document.getElementById('ww-tab-stats'); if(!el) return;
+  var list = lsGet(LS_ENQ, []);
+  var svcCount = (lsGet(LS_ADM, {}).services || C.services || []).length;
+  var last = list.length ? list[0].time : '—';
+  var a = lsGet(LS_ADM, {});
+  el.innerHTML = '<h4>Stats</h4><div class="ww-stat-row">' +
+    '<div class="ww-stat"><b>' + list.length + '</b><span>Enquiries</span></div>' +
+    '<div class="ww-stat"><b>' + svcCount + '</b><span>Services</span></div></div>' +
+    '<h4>Status</h4><p style="font-size:14px">Business: <b>' + (a.open===false ? 'Closed' : 'Open') + '</b><br>Last enquiry: <b>' + esc(last) + '</b><br>Site: ' + esc(C.name||'') + ', ' + esc(C.city||'') + '</p>' +
+    '<h4>AI Assistant</h4><p style="font-size:14px">AI widget site ke neeche right corner mein hai — sirf is business ke baare mein jawab deta hai.</p>';
+}
+window.__wwAdmin = {
+  open: function(){ renderEnq(); renderEdit(); renderStats(); panel.classList.add('open'); },
+  close: function(){ panel.classList.remove('open'); },
+  tab: function(t){
+    document.querySelectorAll('#ww-admin-tabs button').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-tab')===t); });
+    ['enq','edit','stats'].forEach(function(x){ var d = document.getElementById('ww-tab-'+x); if(d) d.style.display = (x===t)?'':'none'; });
+    if (t==='enq') renderEnq(); if (t==='edit') renderEdit(); if (t==='stats') renderStats();
+  }
+};
+window.closeDrawer = function(){ window.__wwAdmin.close(); if (window.__wwAI) window.__wwAI.close(); };
+
+/* ---------- AI assistant ---------- */
+var aiPanel = document.getElementById('ww-ai-panel');
+var msgsEl = document.getElementById('ww-ai-msgs');
+function aiSay(text, who){
+  var d = document.createElement('div'); d.className = 'ww-msg ' + (who||'bot');
+  if (who === 'bot'){ d.innerHTML = text; } else { d.textContent = text; }
+  msgsEl.appendChild(d); msgsEl.scrollTop = msgsEl.scrollHeight;
+}
+function aiAnswer(q){
+  var s = String(q||'').toLowerCase();
+  var has = function(){ for (var i=0;i<arguments.length;i++){ if (s.indexOf(arguments[i]) > -1) return true; } return false; };
+  if (has('namaste','hello','hi','hey','ram ram')) return 'Namaste! Main ' + esc(C.name||'is business') + ' ka AI assistant hoon. Timings, price, address ya booking — kuch bhi poochhiye.';
+  if (has('timing','khula','hours','time','kab','open','band')) return 'Timings: ' + esc(C.hoursText||'—') + '.\n' + (C.hoursNote||'');
+  if (has('price','rate','charge','cost','fees','kitne','paisa','daam')) {
+    var lines = (C.services||[]).map(function(x){ return '• ' + x.name + ' — ' + (x.price||'Price on Enquiry'); }).join('\n');
+    return 'Price details:\n' + (lines||'Har service ka rate Price on Enquiry hai.') + '\nSahi rate ke liye WhatsApp par poochhiye.';
+  }
+  if (has('address','kahan','location','pata','kahaan','rasta','reach')) return 'Address: ' + esc(C.address||'—') + '.';
+  if (has('phone','number','contact','call','whatsapp','mobile')) return 'Aap seedha WhatsApp par message kar sakte hain: ' + '<a href="' + waLink() + '" target="_blank">WhatsApp par baat karein</a>' + ' (' + esc(C.phone||'') + ').';
+  if (has('book','enquir','order','appointment','admission','join','member')) return 'Booking/enquiry bahut easy hai — site par form bhariye ya seedha WhatsApp karein: ' + '<a href="' + waLink() + '" target="_blank">WhatsApp par baat karein</a>' + '.';
+  if (has('admin','password','login')) return 'Admin panel site ke owner ke liye hai — usmein koi password nahi hai, Admin button se seedha khulta hai. Wahan enquiries aur business info manage hoti hai.';
+  var svcs = C.services||[];
+  for (var i=0;i<svcs.length;i++){
+    var nm = String(svcs[i].name||'').toLowerCase();
+    var first = nm.split(' ')[0];
+    if (nm && first.length > 3 && s.indexOf(first) > -1) return svcs[i].name + ' — ' + (svcs[i].price||'Price on Enquiry') + '. ' + 'Aur details ke liye WhatsApp karein.';
+  }
+  var faqs = C.faqs||[];
+  for (var j=0;j<faqs.length;j++){
+    var keys = faqs[j].keys||[];
+    for (var k=0;k<keys.length;k++){ if (s.indexOf(String(keys[k]).toLowerCase()) > -1) return faqs[j].a; }
+  }
+  if (has('about','kaun','detail','info')) return esc(C.about || (C.name + ', ' + C.city + ' — ' + (C.address||'')));
+  return 'Main sirf ' + esc(C.name||'is business') + ' ke baare mein madad kar sakta hoon — timings, price, address ya booking poochhiye. Baaki ke liye WhatsApp par baat karein: ' + '<a href="' + waLink() + '" target="_blank">WhatsApp</a>';
+}
+window.__wwAI = {
+  toggle: function(){ var open = aiPanel.classList.toggle('open'); if (open && !msgsEl.children.length) aiSay('Namaste! Main ' + esc(C.name||'is business') + ' ka AI assistant hoon. Timings, price, address ya booking ke baare mein poochhiye.', 'bot'); },
+  close: function(){ aiPanel.classList.remove('open'); },
+  ask: function(q){ aiSay(q, 'user'); setTimeout(function(){ aiSay(aiAnswer(q), 'bot'); }, 250); }
+};
+document.getElementById('ww-ai-form').addEventListener('submit', function(ev){
+  ev.preventDefault();
+  var inp = document.getElementById('ww-ai-input');
+  var q = inp.value.trim(); if(!q) return;
+  inp.value = ''; window.__wwAI.ask(q);
+});
+(C.chips||['Timings kya hai?','Price kya hai?','Address kya hai?','Booking kaise karein?']).forEach(function(ch){
+  var b = document.createElement('button'); b.type = 'button'; b.textContent = ch;
+  b.onclick = function(){ window.__wwAI.ask(ch); };
+  document.getElementById('ww-ai-chips').appendChild(b);
+});
+document.getElementById('ww-admin-title').textContent = 'Admin — ' + (C.name||'');
+document.getElementById('ww-ai-title').textContent = (C.name||'') + ' AI Assistant';
+applyAdmin();
+renderEnq();
+})();
+</script>
+<!-- ===== /PREMIUM SNIPPET ===== -->
+
+<script>
+/* Off-topic guard: the shared snippet answers any "...kya hai?" with the
+   business About text. Intercept clearly off-topic questions first. */
+(function(){
+  var origAsk = window.__wwAI && window.__wwAI.ask;
+  if(!origAsk) return;
+  var OFF = /(cricket|score|match\b|ipl|football|news|weather|mausam|politic|election|movie|film|song|gaana|\bgame\b|khel|stock|share\b|bitcoin|joke|shayari)/i;
+  var BIZ = /(timing|time|khula|band|open|close|price|rate|charge|cost|fee|daam|address|kahan|kahaan|location|pata|rasta|phone|number|contact|call|whatsapp|mobile|book|order|enquir|admission|join|batch|class|room|cake|pizza|burger|momo|coffee|recharge|repair|smartphone|accessor|cover|service|menu|shop|dukaan|school|hotel|baker|stay|visit|hour|topper|result)/i;
+  window.__wwAI.ask = function(q){
+    var s = String(q||'');
+    if (OFF.test(s) || (/\bkya hai\b/i.test(s) && !BIZ.test(s))) {
+      var msgs = document.getElementById('ww-ai-msgs');
+      var u = document.createElement('div'); u.className='ww-msg user'; u.textContent=q; msgs.appendChild(u);
+      var b = document.createElement('div'); b.className='ww-msg bot';
+      b.textContent = 'Main sirf ' + (window.PREMIUM && window.PREMIUM.name ? window.PREMIUM.name : 'is business') + ' ke baare mein madad kar sakta hoon \u2014 timings, price, address ya booking poochhiye.';
+      msgs.appendChild(b); msgs.scrollTop = msgs.scrollHeight;
+      return;
+    }
+    origAsk(q);
+  };
+})();
+</script>
 </body>
 </html>
